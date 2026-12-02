@@ -1,6 +1,6 @@
 # FastAPI backend for agents: live web search, page extraction and ready datasets
 
-An async FastAPI template that gives your agents, apps and tools three things from [SpecStream](https://specstream.ai/search-api?src=gh-fastapi), the live web data engine: cited answers from the web as it is today, the main text of any page as Markdown, and rows from 326,355 ready lists (194.4M rows across 73 official sources), each row with its source. The SpecStream key stays on the server, one `httpx.AsyncClient` is shared for the app's life, and every route has typed input and output.
+An async FastAPI template that gives your agents, apps and tools three things from [SpecStream](https://specstream.ai/search-api?src=gh-fastapi), the live web data engine: cited answers from the web as it is today, the main text of any page as Markdown, and rows from 326,355 ready lists (194.4M rows from 73 official sources, on December 2, 2026), each row with its source. The SpecStream key stays on the server, one `httpx.AsyncClient` is shared for the app's life, and every route has typed input and output.
 
 SpecStream is first on WideSearch and 99 on SimpleQA Verified ([benchmarks](https://specstream.ai/benchmarks)). Its fast tier answers at a 937 ms median over 6,548 live calls in the 7 days to December 1, 2026.
 
