@@ -6,6 +6,8 @@ SpecStream is first on WideSearch and 99 on SimpleQA Verified ([benchmarks](http
 
 ## Run
 
+Python 3.10 or later.
+
 ```bash
 git clone https://github.com/specstream/fastapi-specstream-agent-backend
 cd fastapi-specstream-agent-backend
@@ -70,7 +72,7 @@ Open federal grant opportunities: 1,097 rows, 26 columns, updated 2026-12-01
 /v1/extract     answers 402 without a key: set SPECSTREAM_API_KEY to search and read pages
 ```
 
-The tests cover null titles, snippets and texts, an empty search, a page that is gone, non `http` addresses, a dataset path outside `/data/`, pricing before spending, 402 and 429 replies, a missing server key and the backend token.
+Tested on Python 3.10 and 3.14. The tests cover null titles, snippets and texts, an empty search, a page that is gone, non `http` addresses, a dataset path outside `/data/`, pricing before spending, 402 and 429 replies, a missing server key and the backend token.
 
 ## Prices
 
